@@ -34,6 +34,7 @@ nav:
   - Changelog: CHANGELOG.md
 
 exclude_docs: |
+  bbguildffxi.json
   cleanup.sql
 
 markdown_extensions:
