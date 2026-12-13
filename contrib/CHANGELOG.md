@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.2.0 (unreleased)
+## 2.2.0-rc1 13/12/2026
   - [CHG] The version check reads `contrib/bbguildffxi.json` from this repository on GitHub instead of avathar.be; the file is updated in each release commit
 
 ## 2.1.0 22/09/2026
